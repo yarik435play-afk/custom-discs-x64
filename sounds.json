@@ -1,0 +1,6 @@
+{
+	"music_disc.artificial_gravity": { "sounds": [ { "name": "customdiscs:records/artificial_gravity", "stream": true } ] },
+	"music_disc.redacted":           { "sounds": [ { "name": "customdiscs:records/redacted", "stream": true } ] },
+	"music_disc.nuke_powder":        { "sounds": [ { "name": "customdiscs:records/nuke_powder", "stream": true } ] },
+	"music_disc.ricochet_love":      { "sounds": [ { "name": "customdiscs:records/ricochet_love", "stream": true } ] }
+}
